@@ -1,0 +1,11 @@
+{
+  "appId": "com.cinemabete.app",
+  "appName": "Cinema Bete",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

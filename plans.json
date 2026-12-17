@@ -1,0 +1,4 @@
+[
+  { "id": "standard", "name": "መደበኛ",       "price": 99,  "currency": "ETB", "days": 30 },
+  { "id": "premium",  "name": "ልዩ / ቤተሰብ", "price": 199, "currency": "ETB", "days": 30 }
+]

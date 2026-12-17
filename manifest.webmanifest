@@ -1,0 +1,30 @@
+{
+  "name": "ሲኒማ ቤቴ · CINEMA BETE",
+  "short_name": "Cinema Bete",
+  "description": "Movies and TV shows Entertainment",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020805",
+  "theme_color": "#020805",
+  "lang": "am",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
